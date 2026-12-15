@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: storage3
-  version: "2.34.1"
+  version: "2.34.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e5462b05f095ba6ea59d95f70c5841dfc67922401aa7f9570e151e9df96c05bd
+  sha256: a09ade06f594366943c3b1a32f4b09e6c3c2a5d7474c9bbc5b1748f4bd32f690
 
 build:
   number: 0
